@@ -1,0 +1,18 @@
+:root{color-scheme:light;--ink:#182d25;--muted:#486458;--pine:#12382c;--accent:#276e55;--line:#d7e2db;--page:#f3f6f3;font-family:Inter,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-size:16px;line-height:1.52}
+.frame{max-width:1460px;margin:auto;padding-inline:clamp(18px,4vw,64px)}
+header{background:var(--pine);color:white;padding-block:18px;font-size:15px;font-weight:650}
+.layout{display:grid;grid-template-columns:minmax(270px,.78fr) minmax(0,1.55fr);gap:clamp(20px,3vw,50px);align-items:start;padding-block:clamp(26px,6vw,88px)}
+h1{margin:0;font-size:clamp(30px,3.6vw,55px);line-height:1.04;letter-spacing:-.035em}
+.intro{color:var(--muted);margin:19px 0 23px;font-size:17px}
+.open-demo{display:inline-flex;align-items:center;gap:12px;border-radius:8px;background:var(--accent);color:white;padding:13px 16px;text-decoration:none;font-weight:700}
+.open-demo:hover{background:#174d3a}
+.open-demo:focus-visible{outline:2px solid #ab6044;outline-offset:4px}
+.note{margin:9px 0 21px;font-size:12px;color:var(--muted)}
+ul{padding-left:18px;margin:0;font-size:14px}
+li+li{margin-top:8px}
+figure{margin:0;padding:8px;background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+figure img{display:block;max-width:100%;height:auto;border-radius:6px}
+figcaption{padding:8px 6px 3px;color:var(--muted);font-size:12px}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}figure{max-width:750px}}
